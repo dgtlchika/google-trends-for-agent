@@ -310,3 +310,13 @@ npm run trends -- --help
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<p align="center">
+  <a href="https://meka.im/brand">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://meka.im/brand/meka-lockup-dark.svg?v=c3c">
+      <source media="(prefers-color-scheme: light)" srcset="https://meka.im/brand/meka-lockup-light.svg?v=c3c">
+      <img src="https://meka.im/brand/meka-lockup-light.svg?v=c3c" alt="MEKA brand guidelines" width="128">
+    </picture>
+  </a>
+</p>
